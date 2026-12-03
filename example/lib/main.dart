@@ -1,6 +1,8 @@
 import 'dart:ffi';
 
 import 'package:ffi/ffi.dart';
+// Flutter 3.47 deprecates this import. package:material_ui is absent on the 3.19 floor.
+// ignore: deprecated_member_use
 import 'package:flutter/material.dart';
 import 'package:jpl_moshier_ephemeris_dart/jpl_moshier_ephemeris_dart.dart';
 

@@ -1,6 +1,7 @@
 # 2.0.1 — unreleased
 
 * `JME_VERSION` is `2.0.1`. On 2027-06-30 UTC, `jme_time_scale_convert` keeps TAI−UTC = 37 s, so TT = UTC + 69.184 s. 2027-07-01 UTC and later still return `JME_ERR`.
+* Desktop, Android, and iOS runtimes are rebuilt from native commit `c8dc5e81675bb8d128501c50aa77a3f48012e901`. `jme_version()` returns `2.0.1`.
 
 # 2.0.0 — unreleased
 

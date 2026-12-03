@@ -1,3 +1,7 @@
+# 2.0.1 — unreleased
+
+* `JME_VERSION` is `2.0.1`. On 2027-06-30 UTC, `jme_time_scale_convert` keeps TAI−UTC = 37 s, so TT = UTC + 69.184 s. 2027-07-01 UTC and later still return `JME_ERR`.
+
 # 2.0.0 — unreleased
 
 * Align Dart constants and generated public headers with JME 2.0.0. Extended-body identifiers now use JME's reserved negative range, so applications that stored their previous numeric values must migrate to the named constants.
@@ -90,7 +94,7 @@ The wrapper maps these 21 functions one-to-one onto the native entry points (sam
 | `JME_MODEL_NUT_IAU_2006A` | `351` | Nutation model: IAU 2000A with IAU 2006 (P03) adjustments (ERFA eraNut06a). |
 | `JME_SIDEREAL_LAHIRI_ICRC` | `406` | Sidereal mode: Lahiri (ICRC definition). |
 | `JME_MODEL_DELTAT_STEPHENSON_ETC_2021` | `407` | Delta-T model: Morrison, Stephenson, Hohenkerk & Zawilski 2021 (Table S15, 2020 revision); used by AUTOMATIC before the IERS table. |
-| `JME_MODEL_DELTAT_MS2004_TABLE1_LINEAR` | `408` | Delta-T model: Morrison & Stephenson 2004 Table 1 with the authors' simple (linear) interpolation; their parabola -20 + 32t^2 outside the table. |
+| `JME_MODEL_DELTAT_MS2004_TABLE1_LINEAR` | `408` | Delta-T model: Morrison & Stephenson 2004 Table 1 with the authors' simple (linear) interpolation; their parabola $-20 + 32t^{2}$ outside the table. |
 
 ### Behaviour changes
 

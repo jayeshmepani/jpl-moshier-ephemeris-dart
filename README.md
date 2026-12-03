@@ -24,6 +24,10 @@ Dart and Flutter setup, and the shared function list, are in the native library'
 
 The binding exposes the shared JME native API: **225 public `jme_*` functions** and **478 public `JME_*` constants**. The two C header include guards are not included in the public-constant count. The PHP and Python wrappers target the same native surface.
 
+## JME 2.0.1
+
+`JME_VERSION` is `2.0.1`.
+
 ## JME 2.0.0 upgrade note
 
 Extended-body identifiers now use JME's negative identifier range, separate from the core body identifiers. Applications that stored the old numeric values must migrate to the corresponding `JME_BODY_*` constants. Function signatures are unchanged.

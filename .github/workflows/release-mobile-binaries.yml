@@ -95,7 +95,7 @@ jobs:
 
   ios:
     name: iOS xcframework
-    runs-on: macos-14
+    runs-on: macos-15
 
     steps:
       - name: Checkout wrapper

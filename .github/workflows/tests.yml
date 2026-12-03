@@ -79,7 +79,7 @@ jobs:
 
   macos-host:
     name: Host tests on macOS
-    runs-on: macos-14
+    runs-on: macos-15
 
     steps:
       - name: Checkout
@@ -119,7 +119,7 @@ jobs:
 
   ios-package:
     name: iOS packaging on macOS
-    runs-on: macos-14
+    runs-on: macos-15
 
     steps:
       - name: Checkout wrapper

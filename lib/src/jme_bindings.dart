@@ -6560,6 +6560,6 @@ const int JME_VECTOR_KM_PER_DAY = 1;
 
 const int JME_VECTOR_KM_PER_SECOND = 3;
 
-const String JME_VERSION = '2.0.1';
+const String JME_VERSION = '2.0.2';
 
 const int JME_VERSION_ID = 400;

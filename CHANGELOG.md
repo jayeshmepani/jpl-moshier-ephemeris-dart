@@ -1,3 +1,8 @@
+# 2.0.2
+
+* `JME_VERSION` is `2.0.2`. On 2027-06-30 UTC, `jme_time_scale_convert` round-trips through 23:59:59. TAI−UTC stays 37 s, so TT = UTC + 69.184 s. 2027-07-01 UTC and later still return `JME_ERR`.
+* Desktop, Android, and iOS runtimes are rebuilt from native commit `0072424f13bad50e5ede1627561326f992410def`. `jme_version()` returns `2.0.2`.
+
 # 2.0.1
 
 * `JME_VERSION` is `2.0.1`. On 2027-06-30 UTC, `jme_time_scale_convert` keeps TAI−UTC = 37 s, so TT = UTC + 69.184 s. 2027-07-01 UTC and later still return `JME_ERR`.

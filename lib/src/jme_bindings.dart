@@ -1958,6 +1958,56 @@ class JmeBindings {
           int Function(double, double, double, ffi.Pointer<ffi.Double>,
               ffi.Pointer<ffi.Double>, ffi.Pointer<ffi.Char>)>();
 
+  /// Calls the native `jme_houses_gauquelin_ex2` entry point.
+  int jme_houses_gauquelin_ex2(
+    double jd_ut,
+    int flags,
+    double geo_lat,
+    double geo_lon,
+    ffi.Pointer<ffi.Double> cusps,
+    ffi.Pointer<ffi.Double> ascmc,
+    ffi.Pointer<ffi.Double> cusps_speed,
+    ffi.Pointer<ffi.Double> ascmc_speed,
+    ffi.Pointer<ffi.Char> error,
+  ) {
+    return _jme_houses_gauquelin_ex2(
+      jd_ut,
+      flags,
+      geo_lat,
+      geo_lon,
+      cusps,
+      ascmc,
+      cusps_speed,
+      ascmc_speed,
+      error,
+    );
+  }
+
+  late final _jme_houses_gauquelin_ex2Ptr = _lookup<
+      ffi.NativeFunction<
+          ffi.Int Function(
+              ffi.Double,
+              ffi.Int,
+              ffi.Double,
+              ffi.Double,
+              ffi.Pointer<ffi.Double>,
+              ffi.Pointer<ffi.Double>,
+              ffi.Pointer<ffi.Double>,
+              ffi.Pointer<ffi.Double>,
+              ffi.Pointer<ffi.Char>)>>('jme_houses_gauquelin_ex2');
+  late final _jme_houses_gauquelin_ex2 =
+      _jme_houses_gauquelin_ex2Ptr.asFunction<
+          int Function(
+              double,
+              int,
+              double,
+              double,
+              ffi.Pointer<ffi.Double>,
+              ffi.Pointer<ffi.Double>,
+              ffi.Pointer<ffi.Double>,
+              ffi.Pointer<ffi.Double>,
+              ffi.Pointer<ffi.Char>)>();
+
   /// Calls the native `jme_jd_add_seconds` entry point.
   double jme_jd_add_seconds(
     double jd,
@@ -6324,6 +6374,8 @@ const int JME_HOUSE_AZIMUTHAL = 314;
 
 const int JME_HOUSE_CAMPANUS = 315;
 
+const int JME_HOUSE_CARTER = 412;
+
 const int JME_HOUSE_EQUAL = 316;
 
 const int JME_HOUSE_GAUQUELIN = 317;
@@ -6344,9 +6396,17 @@ const int JME_HOUSE_POLICH_PAGE = 324;
 
 const int JME_HOUSE_PORPHYRIUS = 325;
 
+const int JME_HOUSE_PULLEN_SD = 409;
+
+const int JME_HOUSE_PULLEN_SR = 410;
+
 const int JME_HOUSE_REGIOMONTANUS = 326;
 
+const int JME_HOUSE_SRIPATI = 411;
+
 const int JME_HOUSE_SUNSHINE = 327;
+
+const int JME_HOUSE_SUNSHINE_MAKRANSKY = 413;
 
 const int JME_HOUSE_VEHLOW_EQUAL = 328;
 
@@ -6472,6 +6532,8 @@ const int JME_SIDEREAL_BABYL_KUGLER3 = 370;
 
 const int JME_SIDEREAL_DELUCE = 371;
 
+const int JME_SIDEREAL_ECL_T0 = 414;
+
 const int JME_SIDEREAL_FAGAN_BRADLEY = 0;
 
 const int JME_SIDEREAL_GALCENT_0SAG = 372;
@@ -6493,6 +6555,8 @@ const int JME_SIDEREAL_LAHIRI_ICRC = 406;
 const int JME_SIDEREAL_RAMAN = 378;
 
 const int JME_SIDEREAL_SASSANIAN = 379;
+
+const int JME_SIDEREAL_SSY_PLANE = 415;
 
 const int JME_SIDEREAL_SS_CITRA = 380;
 
@@ -6560,6 +6624,6 @@ const int JME_VECTOR_KM_PER_DAY = 1;
 
 const int JME_VECTOR_KM_PER_SECOND = 3;
 
-const String JME_VERSION = '2.0.2';
+const String JME_VERSION = '2.1.0';
 
 const int JME_VERSION_ID = 400;

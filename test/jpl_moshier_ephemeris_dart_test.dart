@@ -60,7 +60,7 @@ String _hostPlatformDir() {
 
 void main() {
   group('surface parity', () {
-    test('exports the same 225 native functions as the bundled header', () {
+    test('exports the same 226 native functions as the bundled header', () {
       final header = File('src/include/jme/jme.h').readAsStringSync();
       final headerFunctions = RegExp(r'\b(jme_[A-Za-z0-9_]+)\s*\(')
           .allMatches(header)
@@ -69,11 +69,11 @@ void main() {
           .toList()
         ..sort();
 
-      expect(headerFunctions, hasLength(225));
+      expect(headerFunctions, hasLength(226));
       expect(signatureNames().toList(), orderedEquals(headerFunctions));
     });
 
-    test('exports the same 480 exported constants as the bundled header', () {
+    test('exports the same 487 exported constants as the bundled header', () {
       final header = File('src/include/jme/jme.h').readAsStringSync();
       final headerConstants = RegExp(r'\b(JME_[A-Z0-9_]+)\b')
           .allMatches(header)
@@ -83,12 +83,12 @@ void main() {
           .toList()
         ..sort();
 
-      expect(headerConstants, hasLength(480));
+      expect(headerConstants, hasLength(487));
       expect(constantNames().toList(), orderedEquals(headerConstants));
     });
 
     test('matches the native core constant contract', () {
-      expect(JME_VERSION, '2.0.2');
+      expect(JME_VERSION, '2.1.0');
       expect(JME_OK, 0);
       expect(JME_ERR, -1);
       expect(JME_BODY_SUN, 0);
